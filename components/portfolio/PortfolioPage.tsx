@@ -29,7 +29,6 @@ import {
   Boxes,
 } from "lucide-react";
 import { EASE, fadeUp } from "@/lib/animations";
-import Image from "next/image";
 
 const ICON_SIZE = 20;
 const ICON_PROPS = { size: ICON_SIZE, strokeWidth: 1.8 } as const;
@@ -62,7 +61,6 @@ const PROJECT_CARDS: ServiceShowcaseCard[] = [
     description:
       "A digital healthcare platform that simplifies access to consultations, health records, and patient care services.",
     icon: Icon.Heart,
-    img: "/doctor_capsule.png",
     accent: "#60a5fa",
     features: [
       "Healthcare provider connections",

@@ -16,9 +16,7 @@ export interface ServiceShowcaseCard {
   description: string;
   icon: React.ReactNode;
   accent: string;
-  /** Service chip grid — used for ecosystem cards */
   chips?: string[];
-  /** Feature pill row — used for project cards */
   features?: string[];
 }
 
